@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Accredian Enterprise — Partial Clone
 
-## Getting Started
+A responsive partial recreation of the Accredian Enterprise website built as part of the Full Stack Developer Intern assessment.
 
-First, run the development server:
+## Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Add your Vercel URL here after deployment:
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+https://your-project.vercel.app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## GitHub Repository
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Add your GitHub repository URL here:
 
-## Learn More
+https://github.com/your-username/accredian-enterprise-clone
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- React Icons
+- Next.js App Router
+- Next.js API Routes
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Features
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Responsive enterprise landing page
+- Responsive desktop/mobile navigation
+- Hero section
+- Enterprise track record section
+- Partnership section
+- Accredian Edge section
+- Domain expertise section
+- Course segmentation
+- Target audience section
+- CAT Framework
+- Categorized FAQ accordion
+- Partner testimonials
+- Enterprise enquiry form
+- Next.js API integration
+- Smooth section navigation
+- Responsive footer
+
+---
+
+## Project Structure
+
+```text
+app/
+├── api/
+│   └── enquiry/
+│       └── route.ts
+├── globals.css
+├── layout.tsx
+└── page.tsx
+
+components/
+├── layout/
+│   ├── Navbar.tsx
+│   └── Footer.tsx
+├── sections/
+│   ├── Hero.tsx
+│   ├── TrackRecord.tsx
+│   ├── Partnerships.tsx
+│   ├── AccredianEdge.tsx
+│   ├── DomainExpertise.tsx
+│   ├── CourseSegmentation.tsx
+│   ├── WhoShouldJoin.tsx
+│   ├── CATFramework.tsx
+│   ├── FAQ.tsx
+│   ├── Testimonials.tsx
+│   └── Contact.tsx
+└── ui/
+
+data/
+├── audience.ts
+├── catFramework.ts
+├── courseSegmentation.ts
+├── domains.ts
+├── edge.ts
+├── faq.ts
+├── testimonials.ts
+└── trackRecord.ts
